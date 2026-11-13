@@ -35,7 +35,7 @@ export async function renderClimbingList() {
   const parks = data["data"][0]["parks"]
   const listHTML = parks.map(listTemplate).join("")
   list.innerHTML = listHTML
-} 
+}
 function listTemplate(item) {
   return `<li><a href="${item.irl}">${item.fullName}</a> ${item.states}`
 }

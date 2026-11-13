@@ -23,7 +23,6 @@
 nav {
   display: flex;
   justify-content: center;
-  gap: 1em;
   background-color: var(--bs-black);
   a {
     color: white;

@@ -1,4 +1,5 @@
 import { parkInfoTemplate, footerTemplate } from "./templates.mjs";
+import { enableNavigation } from "./navigation";
 
 function setHeaderInfo(data){
 
@@ -22,4 +23,6 @@ function setParkFooter(data){
 export function setHeaderFooter(data){
     setParkFooter(data)
     setHeaderInfo(data)
+    enableNavigation()
+    
 }
